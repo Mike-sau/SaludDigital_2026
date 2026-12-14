@@ -10,42 +10,53 @@ El proyecto simula un caso real del sector Salud, desde la creación y depuraci�
 SaludDigital_2026/
 │
 ├── data/
+│   ├── base.csv
 │   └── pacientes.csv
-│   └── base.csv
 │
 ├── database/
 │   └── pacientes_clean.csv
 │
 ├── reports/
-│   └── pacientes_atendidos_por_servicio.png
-│   └── distribución_por_sexo.png
-│   └── distribución_de_edades.png
+│   ├── distribución_de_edades.png
+│   ├── distribución_por_sexo.png
+│   ├── pacientes_atendidos_por_servicio.png
 │   └── promedio_de_montos_por_distrito.png
 │
+├── evidencia/
+│   ├── 1_Crear_Carpetas.png
+│   ├── 2_Creando_base.png
+│   ├── 3_Creando_datos.png
+│   ├── 4_ETL_LIMPIEZA.png
+│   ├── 5_Conexion_MongoDB.png
+│   ├── 6_Dataexport_MongoDB.png
+│   └── 7_Reportes.png
+│
 ├── ci/
-│   └── job_jenkins1.png
-│   └── job_jenkins2.png
-│   └── job_jenkins3.png
-│   └── job_jenkins4.png
-│   └── job_jenkins5.png
+│   ├── 1_Creando esquema.png
+│   ├── 2_Generando_Datos.png
+│   ├── 3_ETL.png
+│   ├── 4_Conexion_Mongodb.png
+│   └── 5_Reportes.png
 │
 ├── git/
-│   └── 1er_commit.png
-│   └── 2do_commit.png
-│   └── 3er_commit.png
-│   └── 4to_commit.png
-│   └── 5to_commit.png
+│   ├── 1er_commit.png
+│   ├── 2do_commit.png
+│   ├── 3er_commit.png
+│   ├── 4to_commit.png
+│   ├── 5to_commit.png
 │   └── 6to_commit.png
 │
 ├── scripts/
-│   └── 1_Crear_Carpetas.ipynb
-│   └── 2_Crear_Estructura.ipynb
-│   └── 3_Generar_Data_Turismo.ipynb
-│   └── 4_Proceso_ETL.ipynb
-│   └── 5_Loading_MongoDB.ipynb
+│   ├── 1_Crear_Carpetas.ipynb
+│   ├── 2_Crear_Estructura.ipynb
+│   ├── 3_Generar_Data_Turismo.ipynb
+│   ├── 4_Proceso_ETL.ipynb
+│   ├── 5_Loading_MongoDB.ipynb
 │   └── 6_Reportes.ipynb
 │
-├── README.md
+├── .env.example
+├── .gitignore
+└── README.md
 ```
 ## 👨‍🏫 Autor
 
