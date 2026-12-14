@@ -1,0 +1,10 @@
+# Entorno virtual
+myenv/
+venv/
+.env/
+
+# Archivos temporales
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
