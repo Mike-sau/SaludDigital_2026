@@ -64,3 +64,11 @@ SaludDigital_2026/
 Proyecto desarrollado aplicando conceptos de Big Data, Vs Code, Python, MongoDB y Jenkins.
 Jhosmer Jhonatan Saucedo Centurion
 Fecha: 14.12.2026
+
+## 📝 Conclusiones
+
+- **Demanda por servicio:** El servicio más solicitado fue Medicina General con más de 40,000 atenciones, superando ampliamente a Cardiología, Odontología, Laboratorio y Pediatría, que rondan los 14,000 pacientes cada uno. Esto también refleja cómo el proceso de limpieza asignó a Medicina General los registros que originalmente venían vacíos o sin especificar.
+- **Distribución por sexo:** Se observa una mayor participación del sexo femenino con un **75.3%** frente al **24.7%** del sexo masculino, tendencia influenciada por la imputación de valores nulos durante la etapa de limpieza de datos.
+- **Comportamiento de edades:** Aunque los pacientes abarcan desde 1 hasta 90 años de forma pareja, se nota una concentración fuerte alrededor de los **45 años** (más de 50,000 registros), producto de haber rellenado las edades faltantes con la mediana para no perder información en el análisis.
+- **Promedio de montos por distrito:** Los ingresos promedio son bastante estables entre todos los distritos analizados, manteniéndose entre **S/ 424.02** (Trujillo) y **S/ 427.63** (San Isidro), lo que indica un gasto similar por paciente sin importar su ubicación.
+- **Entorno:** Trabajar con Python, MongoDB, Git/GitHub y Jenkins permitió automatizar todo el flujo de datos de forma ordenada, asegurando que la información esté limpia, respaldada en la nube y validada en cada avance.
